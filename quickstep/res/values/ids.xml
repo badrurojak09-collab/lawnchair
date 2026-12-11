@@ -24,4 +24,7 @@
     <item name="task_view_desktop" type="id" />
     <item name="bottomright_snapshot" type="id" />
     <item name="bubble_bar_flyout_view" type="id" />
+    <item name="action_dismiss_all" type="id" />
+    <item name="action_move_left" type="id" />
+    <item name="action_move_right" type="id" />
 </resources>
