@@ -163,7 +163,7 @@ public class AllAppsState extends LauncherState {
         return new PageAlphaProvider(DECELERATE_2) {
             @Override
             public float getPageAlpha(int pageIndex) {
-                return isWorkspaceVisible(launcher.getDeviceProfile())
+                return isWorkspaceVisible(launcher)
                         ? superPageAlphaProvider.getPageAlpha(pageIndex)
                         : 0;
             }
@@ -173,14 +173,20 @@ public class AllAppsState extends LauncherState {
     @Override
     public int getVisibleElements(Launcher launcher) {
         int elements = ALL_APPS_CONTENT | FLOATING_SEARCH_BAR;
-        if (isWorkspaceVisible(launcher.getDeviceProfile())) {
+        if (isWorkspaceVisible(launcher)) {
             elements |= HOTSEAT_ICONS;
         }
         return elements;
     }
 
-    private static boolean isWorkspaceVisible(DeviceProfile deviceProfile) {
-        return deviceProfile.getDeviceProperties().isTablet() || (Flags.allAppsSheetForHandheld() && Flags.allAppsBlur());
+    private static boolean isWorkspaceVisible(Launcher launcher) {
+        DeviceProfile deviceProfile = launcher.getDeviceProfile();
+        // HyperIOS: on phones, keep the workspace behind the drawer only when background blur
+        // is really active. Without blur the home icons show through the translucent sheet and
+        // overlap the app list, so hide them like the previous (non-sheet) drawer did.
+        return deviceProfile.getDeviceProperties().isTablet()
+                || (Flags.allAppsSheetForHandheld() && Flags.allAppsBlur()
+                    && launcher.isAllAppsBackgroundBlurEnabled());
     }
 
     @Override
