@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hyperos_widget_background">#F2FFFFFF</color>
+    <color name="hyperos_widget_text">#E6000000</color>
+    <color name="hyperos_widget_text_secondary">#99000000</color>
+    <color name="hyperos_widget_accent">#FFFF6900</color>
+    <color name="hyperos_widget_track">#1F000000</color>
+    <color name="hyperos_widget_tile">#14000000</color>
+    <color name="hyperos_widget_chip">#1AFF6900</color>
+</resources>

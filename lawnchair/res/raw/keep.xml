@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@xml/hyperos_clock_widget_info,
+               @xml/hyperos_battery_widget_info,
+               @xml/hyperos_calendar_widget_info,
+               @xml/hyperos_control_center_widget_info,
+               @layout/hyperos_widget_clock,
+               @layout/hyperos_widget_battery,
+               @layout/hyperos_widget_calendar,
+               @layout/hyperos_widget_control_center,
+               @drawable/hyperos_widget_background,
+               @drawable/hyperos_widget_battery_bar,
+               @drawable/hyperos_widget_chip,
+               @drawable/hyperos_widget_tile,
+               @drawable/ic_hyperos_wifi,
+               @drawable/ic_hyperos_bluetooth,
+               @drawable/ic_hyperos_flashlight,
+               @drawable/ic_hyperos_settings"
+    tools:shrinkMode="strict" />

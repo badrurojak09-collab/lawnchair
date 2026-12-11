@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hyperos_widget_background"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="16dp">
+
+    <TextView
+        android:id="@+id/hyperos_clock_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-thin"
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.03"
+        android:text="09:41"
+        android:textColor="@color/hyperos_widget_text"
+        android:textSize="64sp" />
+
+    <TextView
+        android:id="@+id/hyperos_clock_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Kamis, 11 Desember"
+        android:textColor="@color/hyperos_widget_text_secondary"
+        android:textSize="14sp" />
+</LinearLayout>

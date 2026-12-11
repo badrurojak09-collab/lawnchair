@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hyperos_widget_background"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/hyperos_widget_battery_title"
+        android:textColor="@color/hyperos_widget_text_secondary"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/hyperos_battery_percent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:fontFamily="sans-serif-thin"
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.02"
+        android:text="84%"
+        android:textColor="@color/hyperos_widget_text"
+        android:textSize="42sp" />
+
+    <ProgressBar
+        android:id="@+id/hyperos_battery_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="10dp"
+        android:max="100"
+        android:progress="84"
+        android:progressDrawable="@drawable/hyperos_widget_battery_bar" />
+
+    <TextView
+        android:id="@+id/hyperos_battery_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/hyperos_widget_battery_status"
+        android:textColor="@color/hyperos_widget_text_secondary"
+        android:textSize="12sp" />
+</LinearLayout>

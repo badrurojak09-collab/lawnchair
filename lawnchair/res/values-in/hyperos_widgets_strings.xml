@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hyperos_widget_clock_name" translatable="false">Jam HyperOS</string>
+    <string name="hyperos_widget_clock_description" translatable="false">Jam besar dan tanggal, seperti widget jam HyperOS.</string>
+    <string name="hyperos_widget_battery_name" translatable="false">Baterai HyperOS</string>
+    <string name="hyperos_widget_battery_description" translatable="false">Level baterai dan status pengisian.</string>
+    <string name="hyperos_widget_calendar_name" translatable="false">Kalender HyperOS</string>
+    <string name="hyperos_widget_calendar_description" translatable="false">Tanggal hari ini dengan gaya HyperOS.</string>
+    <string name="hyperos_widget_control_center_name" translatable="false">Pusat kontrol HyperOS</string>
+    <string name="hyperos_widget_control_center_description" translatable="false">Jalan pintas Wi-Fi, Bluetooth, lampu dan pengaturan.</string>
+    <string name="hyperos_widget_battery_title" translatable="false">Baterai</string>
+    <string name="hyperos_widget_battery_status" translatable="false">Baterai</string>
+    <string name="hyperos_widget_battery_charging" translatable="false">Mengisi daya</string>
+    <string name="hyperos_widget_calendar_today" translatable="false">Hari ini</string>
+    <string name="hyperos_widget_control_center_title" translatable="false">Pusat kontrol</string>
+    <string name="hyperos_widget_tile_wifi" translatable="false">Wi-Fi</string>
+    <string name="hyperos_widget_tile_bluetooth" translatable="false">Bluetooth</string>
+    <string name="hyperos_widget_tile_torch" translatable="false">Lampu</string>
+    <string name="hyperos_widget_tile_settings" translatable="false">Setelan</string>
+    <string name="hyperos_widget_torch_permission" translatable="false">Izinkan akses kamera untuk memakai lampu.</string>
+    <string name="hyperos_widget_torch_failed" translatable="false">Lampu tidak tersedia.</string>
+</resources>

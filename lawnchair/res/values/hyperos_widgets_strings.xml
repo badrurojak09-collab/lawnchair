@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hyperos_widget_clock_name" translatable="false">HyperOS Clock</string>
+    <string name="hyperos_widget_clock_description" translatable="false">Large clock and date, like the HyperOS clock widget.</string>
+    <string name="hyperos_widget_battery_name" translatable="false">HyperOS Battery</string>
+    <string name="hyperos_widget_battery_description" translatable="false">Battery level and charging state.</string>
+    <string name="hyperos_widget_calendar_name" translatable="false">HyperOS Calendar</string>
+    <string name="hyperos_widget_calendar_description" translatable="false">Today\'s date with the HyperOS style.</string>
+    <string name="hyperos_widget_control_center_name" translatable="false">HyperOS Control center</string>
+    <string name="hyperos_widget_control_center_description" translatable="false">Wi-Fi, Bluetooth, flashlight and settings shortcuts.</string>
+    <string name="hyperos_widget_battery_title" translatable="false">Battery</string>
+    <string name="hyperos_widget_battery_status" translatable="false">Battery</string>
+    <string name="hyperos_widget_battery_charging" translatable="false">Charging</string>
+    <string name="hyperos_widget_calendar_today" translatable="false">Today</string>
+    <string name="hyperos_widget_control_center_title" translatable="false">Control center</string>
+    <string name="hyperos_widget_tile_wifi" translatable="false">Wi-Fi</string>
+    <string name="hyperos_widget_tile_bluetooth" translatable="false">Bluetooth</string>
+    <string name="hyperos_widget_tile_torch" translatable="false">Flashlight</string>
+    <string name="hyperos_widget_tile_settings" translatable="false">Settings</string>
+    <string name="hyperos_widget_torch_permission" translatable="false">Allow the camera permission to use the flashlight.</string>
+    <string name="hyperos_widget_torch_failed" translatable="false">The flashlight is not available.</string>
+</resources>
