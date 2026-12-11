@@ -11,7 +11,10 @@ Changes made by the owner of this repository:
 - Build memory settings in `gradle.properties` adjusted for a small machine.
 - On phones, the home screen behind the app drawer is hidden when background
   blur is not active, so the home icons no longer show through the transparent
-  drawer and overlap the app list. Tablets are unchanged.
+  drawer and overlap the app list. Tablets are unchanged. The home screen keeps
+  its normal drawer fade, so opening and closing stay smooth.
+- Default app and folder icon shape set to `cupertino`, the iOS squircle, so
+  icons have an iOS look on a fresh install or after a settings reset.
 
 The original code is licensed under the Apache License, Version 2.0.
 See `LICENSE.txt`. The original copyright notices are kept.

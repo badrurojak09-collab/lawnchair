@@ -199,6 +199,20 @@ public class AllAppsSwipeController extends AbstractStateChangeTouchController {
     }
 
     /**
+     * HyperIOS: on phones the home screen must be hidden behind All Apps when background blur is
+     * not active. Without blur the home icons show through the translucent drawer.
+     *
+     * <p>This is a runtime check, because background blur also depends on the device (cross-window
+     * blur support), not only on the build flag. Only the workspace alpha uses it: the drawer
+     * animation keeps its normal fade in both directions, so the home screen fades out and in
+     * smoothly and never pops at the end of the animation.
+     */
+    public static boolean shouldHideWorkspaceBehindAllApps(Launcher launcher) {
+        return launcher.getDeviceProfile().getDeviceProperties().isPhone()
+                && !(Flags.allAppsBlur() && launcher.isAllAppsBackgroundBlurEnabled());
+    }
+
+    /**
      * Applies Animation config values for transition from all apps to home.
      */
     public static void applyAllAppsToNormalConfig(Launcher launcher, StateAnimationConfig config) {

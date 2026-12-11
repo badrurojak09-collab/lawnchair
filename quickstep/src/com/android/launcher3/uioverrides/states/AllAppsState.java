@@ -29,6 +29,7 @@ import com.android.launcher3.Flags;
 import com.android.launcher3.Launcher;
 import com.android.launcher3.LauncherState;
 import com.android.launcher3.R;
+import com.android.launcher3.touch.AllAppsSwipeController;
 import com.android.launcher3.views.ActivityContext;
 import com.android.launcher3.views.ScrimColors;
 import com.android.quickstep.util.BaseDepthControllerImpl;
@@ -180,13 +181,11 @@ public class AllAppsState extends LauncherState {
     }
 
     private static boolean isWorkspaceVisible(Launcher launcher) {
-        DeviceProfile deviceProfile = launcher.getDeviceProfile();
         // HyperIOS: on phones, keep the workspace behind the drawer only when background blur
         // is really active. Without blur the home icons show through the translucent sheet and
-        // overlap the app list, so hide them like the previous (non-sheet) drawer did.
-        return deviceProfile.getDeviceProperties().isTablet()
-                || (Flags.allAppsSheetForHandheld() && Flags.allAppsBlur()
-                    && launcher.isAllAppsBackgroundBlurEnabled());
+        // overlap the app list. This uses the same check as the drawer animation config so the
+        // alphas and the fade interpolators always agree.
+        return !AllAppsSwipeController.shouldHideWorkspaceBehindAllApps(launcher);
     }
 
     @Override
