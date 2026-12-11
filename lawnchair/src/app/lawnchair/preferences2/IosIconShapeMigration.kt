@@ -30,8 +30,7 @@ import com.android.launcher3.R
  */
 class IosIconShapeMigration(private val context: Context) : DataMigration<Preferences> {
 
-    override suspend fun shouldMigrate(currentData: Preferences): Boolean =
-        !currentData.contains(MIGRATION_DONE)
+    override suspend fun shouldMigrate(currentData: Preferences): Boolean = !currentData.contains(MIGRATION_DONE)
 
     override suspend fun migrate(currentData: Preferences): Preferences {
         val iconShape = context.getString(R.string.config_default_icon_shape)
