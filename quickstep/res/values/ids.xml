@@ -16,9 +16,12 @@
 -->
 <resources>
     <!--
-         HyperIOS: the lawnchair layout-v28 and layout-v31 copies of task_desktop do not
-         declare this id. With minSdk 34 the versioned copy replaces the base layout, so the
-         id must be declared here to keep R.id.desktop_content available.
+         HyperIOS: with minSdk 34, aapt2 folds the layout-v28 and layout-v31 copies of
+         task_desktop into the base layout and drops the base copy. These ids are then no
+         longer defined anywhere, so keep them here for the code that refers to them.
     -->
     <item name="desktop_content" type="id" />
+    <item name="task_view_desktop" type="id" />
+    <item name="bottomright_snapshot" type="id" />
+    <item name="bubble_bar_flyout_view" type="id" />
 </resources>
