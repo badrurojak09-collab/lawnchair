@@ -1,0 +1,14 @@
+# Modifications
+
+This project is a modified version of Lawnchair
+(https://github.com/LawnchairLauncher/lawnchair), branch 16-dev.
+
+Changes made by the owner of this repository:
+
+- App name changed to "HyperIOS".
+- Application ID of the GitHub build changed to `app.hyperios.launcher`,
+  so it can be installed next to the official Lawnchair.
+- Build memory settings in `gradle.properties` adjusted for a small machine.
+
+The original code is licensed under the Apache License, Version 2.0.
+See `LICENSE.txt`. The original copyright notices are kept.
