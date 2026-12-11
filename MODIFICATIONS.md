@@ -15,6 +15,10 @@ Changes made by the owner of this repository:
   its normal drawer fade, so opening and closing stay smooth.
 - Default app and folder icon shape set to `cupertino`, the iOS squircle, so
   icons have an iOS look on a fresh install or after a settings reset.
+- A one-time data migration sets the app and folder shape to `cupertino` on
+  installs that already store a shape, so the iOS look also shows after an
+  update. A shape the user picks later is kept.
+- Minimum Android version raised to Android 14 (API 34).
 
 The original code is licensed under the Apache License, Version 2.0.
 See `LICENSE.txt`. The original copyright notices are kept.
