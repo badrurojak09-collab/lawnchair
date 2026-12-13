@@ -15,5 +15,16 @@
                @drawable/ic_hyperos_wifi,
                @drawable/ic_hyperos_bluetooth,
                @drawable/ic_hyperos_flashlight,
-               @drawable/ic_hyperos_settings"
+               @drawable/ic_hyperos_settings,
+               @layout/hyperos_control_center_panel,
+               @drawable/hyperos_panel_background,
+               @drawable/hyperos_panel_tile,
+               @drawable/hyperos_panel_tile_active,
+               @drawable/hyperos_panel_chip,
+               @drawable/ic_hyperos_data,
+               @drawable/ic_hyperos_rotation,
+               @drawable/ic_hyperos_airplane,
+               @drawable/ic_hyperos_dnd,
+               @drawable/ic_hyperos_brightness,
+               @drawable/ic_hyperos_notifications"
     tools:shrinkMode="strict" />

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hyperos_panel_background">#F2F4F4F6</color>
+    <color name="hyperos_panel_text">#E6000000</color>
+    <color name="hyperos_panel_text_secondary">#99000000</color>
+    <color name="hyperos_panel_icon">#E6000000</color>
+    <color name="hyperos_panel_scrim">#4D000000</color>
+    <color name="hyperos_panel_tile">#14000000</color>
+    <color name="hyperos_panel_tile_active">#33007AFF</color>
+    <color name="hyperos_panel_accent">#FF007AFF</color>
+    <color name="hyperos_panel_chip">#1F000000</color>
+
+    <string name="hyperos_panel_tile_wifi">Wi-Fi</string>
+    <string name="hyperos_panel_tile_data">Data</string>
+    <string name="hyperos_panel_tile_bluetooth">Bluetooth</string>
+    <string name="hyperos_panel_tile_torch">Senter</string>
+    <string name="hyperos_panel_tile_rotation">Rotasi</string>
+    <string name="hyperos_panel_tile_airplane">Mode pesawat</string>
+    <string name="hyperos_panel_tile_dnd">Jangan ganggu</string>
+    <string name="hyperos_panel_tile_settings">Setelan</string>
+    <string name="hyperos_panel_tile_brightness">Kecerahan</string>
+    <string name="hyperos_panel_notifications">Notifikasi</string>
+    <string name="hyperos_panel_close">Tutup</string>
+    <string name="hyperos_panel_notifications_unavailable">Panel notifikasi sistem tidak bisa dibuka dari aplikasi biasa. Pakai tombol notifikasi bawaan Android.</string>
+    <string name="hyperos_panel_write_settings">Izinkan Lawnchair mengubah setelan sistem untuk kecerahan dan rotasi.</string>
+    <string name="hyperos_panel_dnd_access">Izinkan akses Jangan ganggu untuk Lawnchair.</string>
+    <string name="hyperos_panel_torch_permission">Izin kamera dibutuhkan untuk menyalakan senter.</string>
+    <string name="hyperos_panel_torch_failed">Senter tidak bisa diubah di perangkat ini.</string>
+    <string name="hyperos_mode_heading">HyperOS</string>
+    <string name="hyperos_mode_apply">Aktifkan mode HyperOS</string>
+    <string name="hyperos_mode_apply_summary">Swipe turun membuka Control Center HyperOS. Double tap memakai Device Admin, bukan accessibility.</string>
+    <string name="hyperos_mode_applied">Mode HyperOS aktif</string>
+    <string name="hyperos_mode_open_panel">Buka Control Center HyperOS</string>
+    <string name="hyperos_mode_open_panel_summary">Pratinjau panel tanpa menunggu gestur.</string>
+    <string name="gesture_handler_hyperos_control_center">Control Center HyperOS</string>
+</resources>

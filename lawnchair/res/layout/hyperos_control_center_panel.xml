@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hyperos_panel_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:id="@+id/hyperos_panel_scrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/hyperos_panel_scrim" />
+
+    <LinearLayout
+        android:id="@+id/hyperos_panel_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="@drawable/hyperos_panel_background"
+        android:elevation="8dp"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="20dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/hyperos_panel_clock"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-thin"
+                android:includeFontPadding="false"
+                android:letterSpacing="-0.03"
+                android:text="21:04"
+                android:textColor="@color/hyperos_panel_text"
+                android:textSize="34sp" />
+
+            <TextView
+                android:id="@+id/hyperos_panel_notifications"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/hyperos_panel_chip"
+                android:drawablePadding="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="8dp"
+                android:text="@string/hyperos_panel_notifications"
+                android:textColor="@color/hyperos_panel_text"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/hyperos_panel_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="Kamis, 13 Desember"
+            android:textColor="@color/hyperos_panel_text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@string/hyperos_panel_tile_brightness"
+                android:src="@drawable/ic_hyperos_brightness" />
+
+            <SeekBar
+                android:id="@+id/hyperos_brightness"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/hyperos_panel_tile_brightness"
+                android:max="100" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_wifi"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_wifi"
+                        android:src="@drawable/ic_hyperos_wifi" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_wifi" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_bluetooth"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_bluetooth"
+                        android:src="@drawable/ic_hyperos_bluetooth" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_bluetooth" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_rotation"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_rotation"
+                        android:src="@drawable/ic_hyperos_rotation" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_rotation" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_dnd"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_dnd"
+                        android:src="@drawable/ic_hyperos_dnd" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_dnd" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_data"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_data"
+                        android:src="@drawable/ic_hyperos_data" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_data" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_torch"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_torch"
+                        android:src="@drawable/ic_hyperos_flashlight" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_torch" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_airplane"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_airplane"
+                        android:src="@drawable/ic_hyperos_airplane" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_airplane" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/hyperos_tile_settings"
+                    style="@style/Widget.HyperosPanel.Tile">
+
+                    <ImageView
+                        style="@style/Widget.HyperosPanel.TileIcon"
+                        android:contentDescription="@string/hyperos_panel_tile_settings"
+                        android:src="@drawable/ic_hyperos_settings" />
+
+                    <TextView
+                        style="@style/Widget.HyperosPanel.TileLabel"
+                        android:text="@string/hyperos_panel_tile_settings" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/hyperos_panel_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/hyperos_panel_chip"
+            android:fontFamily="sans-serif-medium"
+            android:paddingStart="22dp"
+            android:paddingTop="9dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="9dp"
+            android:text="@string/hyperos_panel_close"
+            android:textColor="@color/hyperos_panel_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+</FrameLayout>
